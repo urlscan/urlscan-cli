@@ -5,7 +5,7 @@ Subscription sub-commands
 ### Options
 
 ```
-  -h, --help   help for subscription
+  -h, --help[=true|false]   help for subscription
 ```
 
 ### SEE ALSO

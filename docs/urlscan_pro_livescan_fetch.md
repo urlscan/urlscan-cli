@@ -16,10 +16,10 @@ urlscan pro livescan fetch [flags]
 ### Options
 
 ```
-  -f, --force               Force overwrite an existing file
-  -h, --help                help for fetch
-  -o, --output string       Output file name (default <file-hash>)
-  -s, --scanner-id string   ID of the scanner (required)
+  -f, --force[=true|false]   Force overwrite an existing file
+  -h, --help[=true|false]    help for fetch
+  -o, --output string        Output file name (default <file-hash>)
+  -s, --scanner-id string    ID of the scanner (required)
 ```
 
 ### SEE ALSO

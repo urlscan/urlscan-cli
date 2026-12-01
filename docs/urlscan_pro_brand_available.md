@@ -15,7 +15,7 @@ urlscan pro brand available [flags]
 ### Options
 
 ```
-  -h, --help   help for available
+  -h, --help[=true|false]   help for available
 ```
 
 ### SEE ALSO

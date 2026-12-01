@@ -5,7 +5,7 @@ Manage API key
 ### Options
 
 ```
-  -h, --help   help for key
+  -h, --help[=true|false]   help for key
 ```
 
 ### SEE ALSO

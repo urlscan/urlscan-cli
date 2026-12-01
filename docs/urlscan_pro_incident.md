@@ -5,7 +5,7 @@ Incident sub-commands
 ### Options
 
 ```
-  -h, --help   help for incident
+  -h, --help[=true|false]   help for incident
 ```
 
 ### SEE ALSO

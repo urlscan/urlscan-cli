@@ -17,7 +17,7 @@ urlscan search count <query> [flags]
 
 ```
   -D, --datasource string   Datasources to search: scans (urlscan.io), hostnames, incidents, notifications, certificates (urlscan Pro) (default "scans")
-  -h, --help                help for count
+  -h, --help[=true|false]   help for count
 ```
 
 ### SEE ALSO

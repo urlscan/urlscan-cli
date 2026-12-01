@@ -16,7 +16,7 @@ urlscan pro livescan purge [flags]
 ### Options
 
 ```
-  -h, --help                help for purge
+  -h, --help[=true|false]   help for purge
   -s, --scanner-id string   ID of the scanner (required)
 ```
 

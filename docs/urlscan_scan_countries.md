@@ -15,7 +15,7 @@ urlscan scan countries [flags]
 ### Options
 
 ```
-  -h, --help   help for countries
+  -h, --help[=true|false]   help for countries
 ```
 
 ### SEE ALSO

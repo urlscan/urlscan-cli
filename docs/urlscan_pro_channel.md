@@ -5,7 +5,7 @@ Channel sub-commands
 ### Options
 
 ```
-  -h, --help   help for channel
+  -h, --help[=true|false]   help for channel
 ```
 
 ### SEE ALSO

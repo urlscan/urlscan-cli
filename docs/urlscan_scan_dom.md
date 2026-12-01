@@ -1,6 +1,6 @@
 ## urlscan scan dom
 
-Download a dom by UUID
+Download a DOM by UUID
 
 ```
 urlscan scan dom <uuid> [flags]
@@ -17,8 +17,8 @@ urlscan scan dom <uuid> [flags]
 
 ```
   -P, --directory-prefix string   Set directory prefix where file will be saved (default ".")
-  -f, --force                     Force overwrite an existing file
-  -h, --help                      help for dom
+  -f, --force[=true|false]        Force overwrite an existing file
+  -h, --help[=true|false]         help for dom
   -o, --output string             Output file name (default <uuid>)
 ```
 

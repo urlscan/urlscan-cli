@@ -17,7 +17,7 @@ urlscan pro subscription search [flags]
 
 ```
   -D, --datasource string   datasource to search in (scans or hostnames) (default "scans")
-  -h, --help                help for search
+  -h, --help[=true|false]   help for search
 ```
 
 ### SEE ALSO

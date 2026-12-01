@@ -16,7 +16,7 @@ urlscan scan result <uuid> [flags]
 ### Options
 
 ```
-  -h, --help   help for result
+  -h, --help[=true|false]   help for result
 ```
 
 ### SEE ALSO

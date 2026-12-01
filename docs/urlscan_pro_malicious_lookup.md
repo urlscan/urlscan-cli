@@ -23,8 +23,8 @@ urlscan pro malicious lookup <type> <value> [flags]
 ### Options
 
 ```
-  -h, --help     help for lookup
-      --refang   Refang an input (convert '[.]' back to '.' and so on)
+  -h, --help[=true|false]     help for lookup
+      --refang[=true|false]   Refang an input (convert '[.]' back to '.' and so on)
 ```
 
 ### SEE ALSO

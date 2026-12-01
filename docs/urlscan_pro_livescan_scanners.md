@@ -15,7 +15,7 @@ urlscan pro livescan scanners [flags]
 ### Options
 
 ```
-  -h, --help   help for scanners
+  -h, --help[=true|false]   help for scanners
 ```
 
 ### SEE ALSO

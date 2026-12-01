@@ -16,7 +16,7 @@ urlscan pro visibility reset [flags]
 ### Options
 
 ```
-  -h, --help   help for reset
+  -h, --help[=true|false]   help for reset
 ```
 
 ### SEE ALSO

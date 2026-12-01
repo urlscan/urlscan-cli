@@ -16,7 +16,7 @@ urlscan pro saved-search delete [flags]
 ### Options
 
 ```
-  -h, --help   help for delete
+  -h, --help[=true|false]   help for delete
 ```
 
 ### SEE ALSO

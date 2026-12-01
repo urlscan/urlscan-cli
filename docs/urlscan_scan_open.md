@@ -16,7 +16,7 @@ urlscan scan open <uuid> [flags]
 ### Options
 
 ```
-  -h, --help   help for open
+  -h, --help[=true|false]   help for open
 ```
 
 ### SEE ALSO

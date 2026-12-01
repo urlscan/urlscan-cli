@@ -9,7 +9,7 @@ urlscan key set [flags]
 ### Options
 
 ```
-  -h, --help   help for set
+  -h, --help[=true|false]   help for set
 ```
 
 ### SEE ALSO

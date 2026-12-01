@@ -15,7 +15,7 @@ urlscan user [flags]
 ### Options
 
 ```
-  -h, --help   help for user
+  -h, --help[=true|false]   help for user
 ```
 
 ### SEE ALSO

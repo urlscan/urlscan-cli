@@ -16,7 +16,7 @@ urlscan pro visibility update [flags]
 ### Options
 
 ```
-  -h, --help                help for update
+  -h, --help[=true|false]   help for update
   -v, --visibility string   The new visibility of the scan result: public, unlisted, private, deleted
 ```
 
