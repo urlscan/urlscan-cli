@@ -25,10 +25,10 @@ urlscan pro datadump download [flags]
 
 ```
   -P, --directory-prefix string   Set directory prefix where file will be saved (default ".")
-  -x, --extract                   Extract the downloaded file
-  -F, --follow                    Download missing files from the datadump path
-  -f, --force                     Force overwrite an existing file
-  -h, --help                      help for download
+  -x, --extract[=true|false]      Extract the downloaded file
+  -F, --follow[=true|false]       Download missing files from the datadump path
+  -f, --force[=true|false]        Force overwrite an existing file
+  -h, --help[=true|false]         help for download
   -o, --output string             Output file name (default <path>.gz)
 ```
 

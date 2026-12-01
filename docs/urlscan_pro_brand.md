@@ -5,7 +5,7 @@ Brand sub-commands
 ### Options
 
 ```
-  -h, --help   help for brand
+  -h, --help[=true|false]   help for brand
 ```
 
 ### SEE ALSO

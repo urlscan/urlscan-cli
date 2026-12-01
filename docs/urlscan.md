@@ -5,7 +5,7 @@ A CLI tool for interacting with urlscan.io
 ### Options
 
 ```
-  -h, --help   help for urlscan
+  -h, --help[=true|false]   help for urlscan
 ```
 
 ### SEE ALSO

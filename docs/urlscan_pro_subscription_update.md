@@ -19,14 +19,14 @@ urlscan pro subscription update [flags]
   -d, --description string              Description of the subscription (optional)
   -e, --email-addresses strings         Email addresses to send notifications to (required)
   -f, --frequency string                Frequency of notifications (live, hourly or daily) (required)
-  -h, --help                            help for update
-  -t, --ignore-time                     Whether to ignore time constraints (default false)
+  -h, --help[=true|false]               help for update
+  -t, --ignore-time[=true|false]        Whether to ignore time constraints (default false)
       --incident-channel-ids strings    Array of incident channel IDs associated with this subscription
       --incident-creation-mode string   Incident creation rule (none, default, always, ignore-if-exists)
       --incident-profile-id string      Incident Profile ID associated with this subscription
       --incident-visibility string      Incident visibility (unlisted, private)
       --incident-watch-keys string      Source/key to watch in the incident (scans/page.url, scans/page.domain, scans/page.ip, scans/page.apexDomain, hostnames/hostname, hostnames/domain)
-  -a, --is-active                       Whether the subscription is active (default true)
+  -a, --is-active[=true|false]          Whether the subscription is active (default true)
   -n, --name string                     Name of the subscription (required)
       --permissions strings             Permissions (team:read, team:write)
   -s, --search-ids strings              Array of search IDs associated with this subscription (required)

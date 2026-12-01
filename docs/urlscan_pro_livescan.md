@@ -5,13 +5,13 @@ Livescan sub-commands
 ### Options
 
 ```
-  -h, --help   help for livescan
+  -h, --help[=true|false]   help for livescan
 ```
 
 ### SEE ALSO
 
 * [urlscan pro](urlscan_pro.md)	 - Pro sub-commands
-* [urlscan pro livescan dom](urlscan_pro_livescan_dom.md)	 - Get dom of a live scan
+* [urlscan pro livescan dom](urlscan_pro_livescan_dom.md)	 - Get DOM of a live scan
 * [urlscan pro livescan download](urlscan_pro_livescan_download.md)	 - Download a resource of a live scan by SHA256 file hash
 * [urlscan pro livescan fetch](urlscan_pro_livescan_fetch.md)	 - Fetch a response or a download of a live scan by SHA256 file hash
 * [urlscan pro livescan purge](urlscan_pro_livescan_purge.md)	 - Purge a temporary live scan

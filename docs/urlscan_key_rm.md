@@ -9,7 +9,7 @@ urlscan key rm [flags]
 ### Options
 
 ```
-  -h, --help   help for rm
+  -h, --help[=true|false]   help for rm
 ```
 
 ### SEE ALSO

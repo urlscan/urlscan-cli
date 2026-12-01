@@ -5,7 +5,7 @@ Data dump sub-commands
 ### Options
 
 ```
-  -h, --help   help for datadump
+  -h, --help[=true|false]   help for datadump
 ```
 
 ### SEE ALSO

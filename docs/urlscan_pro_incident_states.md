@@ -16,7 +16,7 @@ urlscan pro incident states [flags]
 ### Options
 
 ```
-  -h, --help   help for states
+  -h, --help[=true|false]   help for states
 ```
 
 ### SEE ALSO

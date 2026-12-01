@@ -16,7 +16,7 @@ urlscan pro incident close [flags]
 ### Options
 
 ```
-  -h, --help   help for close
+  -h, --help[=true|false]   help for close
 ```
 
 ### SEE ALSO

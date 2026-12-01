@@ -16,7 +16,7 @@ urlscan pro livescan result [flags]
 ### Options
 
 ```
-  -h, --help                help for result
+  -h, --help[=true|false]   help for result
   -s, --scanner-id string   ID of the scanner (required)
 ```
 

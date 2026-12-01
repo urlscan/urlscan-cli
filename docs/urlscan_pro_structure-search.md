@@ -16,8 +16,8 @@ urlscan pro structure-search <uuid> [flags]
 ### Options
 
 ```
-      --all                   Return all results; limit is ignored if --all is specified (default false)
-  -h, --help                  help for structure-search
+      --all[=true|false]      Return all results; limit is ignored if --all is specified (default false)
+  -h, --help[=true|false]     help for structure-search
   -l, --limit int             Maximum number of results that will be returned by the iterator (default to --size, i.e. one page)
   -q, --query string          Additional query filter
       --search-after string   For retrieving the next batch of results, value of the sort attribute of the last (oldest) result you received (comma-separated)

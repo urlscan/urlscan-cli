@@ -5,7 +5,7 @@ Visibility sub-commands
 ### Options
 
 ```
-  -h, --help   help for visibility
+  -h, --help[=true|false]   help for visibility
 ```
 
 ### SEE ALSO

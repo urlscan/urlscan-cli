@@ -16,7 +16,7 @@ urlscan pro incident copy [flags]
 ### Options
 
 ```
-  -h, --help   help for copy
+  -h, --help[=true|false]   help for copy
 ```
 
 ### SEE ALSO

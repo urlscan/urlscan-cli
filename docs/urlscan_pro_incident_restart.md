@@ -16,7 +16,7 @@ urlscan pro incident restart [flags]
 ### Options
 
 ```
-  -h, --help   help for restart
+  -h, --help[=true|false]   help for restart
 ```
 
 ### SEE ALSO

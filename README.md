@@ -60,7 +60,7 @@ $ echo "<api_key>" | urlscan key set -
 ```
 
 > [!NOTE]
-> Keyring suport for Linux depends on [GNOME Keyring](https://wiki.gnome.org/Projects/GnomeKeyring). See [troubleshooting](./docs/troubleshooting.md#keyring) for details.
+> Keyring support for Linux depends on [GNOME Keyring](https://wiki.gnome.org/Projects/GnomeKeyring). See [troubleshooting](./docs/troubleshooting.md#keyring) for details.
 
 ### Basic Commands
 

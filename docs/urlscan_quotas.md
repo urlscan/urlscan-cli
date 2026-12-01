@@ -9,7 +9,7 @@ urlscan quotas [flags]
 ### Options
 
 ```
-  -h, --help   help for quotas
+  -h, --help[=true|false]   help for quotas
 ```
 
 ### SEE ALSO

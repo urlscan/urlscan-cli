@@ -18,7 +18,7 @@ urlscan pro saved-search update [flags]
 ```
   -D, --datasource string         Which data this saved search operates on (hostnames or scans) (default "scans")
   -d, --description string        Short description of the saved search (optional)
-  -h, --help                      help for update
+  -h, --help[=true|false]         help for update
   -l, --long-description string   Long description of the saved search (optional)
   -n, --name string               Name of the saved search (required)
   -P, --pass int                  2 for inline-matching, 10 for bookmark-only (default 2)

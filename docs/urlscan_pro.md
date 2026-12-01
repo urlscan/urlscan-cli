@@ -5,7 +5,7 @@ Pro sub-commands
 ### Options
 
 ```
-  -h, --help   help for pro
+  -h, --help[=true|false]   help for pro
 ```
 
 ### SEE ALSO

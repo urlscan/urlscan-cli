@@ -16,7 +16,7 @@ urlscan pro incident get [flags]
 ### Options
 
 ```
-  -h, --help   help for get
+  -h, --help[=true|false]   help for get
 ```
 
 ### SEE ALSO

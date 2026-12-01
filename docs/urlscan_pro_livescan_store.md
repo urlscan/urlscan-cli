@@ -9,14 +9,14 @@ urlscan pro livescan store [flags]
 ### Examples
 
 ```
-  urlscan pro livescan store <scan-id> -S <scanner-id>
+  urlscan pro livescan store <scan-id> -s <scanner-id>
   echo <scan-id> | urlscan pro livescan store - -s <scanner-id>
 ```
 
 ### Options
 
 ```
-  -h, --help                help for store
+  -h, --help[=true|false]   help for store
   -s, --scanner-id string   ID of the scanner (required)
   -v, --visibility string   Visibility of the scan (public, unlisted or private) (default "private")
 ```

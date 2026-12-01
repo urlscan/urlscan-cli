@@ -12,7 +12,7 @@ var domCmdExample = `  urlscan scan dom <uuid>
 
 var domCmd = &cobra.Command{
 	Use:     "dom <uuid>",
-	Short:   "Download a dom by UUID",
+	Short:   "Download a DOM by UUID",
 	Example: domCmdExample,
 	Annotations: map[string]string{
 		"args": "exact1",

@@ -5,7 +5,7 @@ Malicious sub-commands
 ### Options
 
 ```
-  -h, --help   help for malicious
+  -h, --help[=true|false]   help for malicious
 ```
 
 ### SEE ALSO

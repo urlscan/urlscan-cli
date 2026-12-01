@@ -16,7 +16,7 @@ urlscan pro incident fork [flags]
 ### Options
 
 ```
-  -h, --help   help for fork
+  -h, --help[=true|false]   help for fork
 ```
 
 ### SEE ALSO

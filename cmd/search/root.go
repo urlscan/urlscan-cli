@@ -15,7 +15,7 @@ var rootCmdExample = `  urlscan search <query>
 
 var rootCmdLong = `Search by a query.
 
-A query uses Elasticsearch query string syntax, For example, page.domain:example.com AND date:>now-1h.
+A query uses Elasticsearch query string syntax. For example, page.domain:example.com AND date:>now-1h.
 
 To discover which fields you can use in a query, use "search fields".
 
