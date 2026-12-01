@@ -6,7 +6,7 @@
 - [golangci-lint](https://github.com/golangci/golangci-lint) as a linter
 - [Lefthook](https://github.com/evilmartians/lefthook) as a pre-commit hook manager
 - [GoReleaser](https://github.com/goreleaser/goreleaser) as a release manager
-- [Bats](https://github.com/bats-core/bats-core) as a integration test framework
+- [Bats](https://github.com/bats-core/bats-core) as an integration test framework
 
 ## Setup
 

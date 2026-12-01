@@ -11,7 +11,7 @@ var responseCmdExample = `  urlscan scan response <file-hash>
   echo "<file-hash>" | urlscan scan response -`
 
 var responseCmd = &cobra.Command{
-	Use:     "response <flile-hash>",
+	Use:     "response <file-hash>",
 	Short:   "Get a response by SHA256 file hash",
 	Example: responseCmdExample,
 	Annotations: map[string]string{
